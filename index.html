@@ -60,7 +60,7 @@
         #boot .tips span:first-child { opacity: 1; }
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-DV-_jaOi.js"></script>
+    <script type="module" crossorigin src="./assets/index-DiqJ_5Vv.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-CYHRCbRg.css">
   </head>
   <body>
@@ -87,13 +87,15 @@
   #odn a.odn-item:hover, #odn a.odn-item:focus-visible { background: #f1f1f3; outline: none; }
   #odn [aria-current] { background: #f6f6f8; }
   @media (prefers-reduced-motion: reduce) { #odn .odn-chev { transition: none; } }
+  /* the demos' own top-centre cards (caption, game HUD, status line) sit below the switcher */
+  .pd-caption, .wg-top, .hp-top, .twist-top, .twist-status, .quad-top, .quad-status { margin-top: 48px; }
 </style>
 <details id="odn">
   <summary aria-label="Switch device, now showing Peel">
     <span class="odn-label">Ooze demos</span><span class="odn-name">Peel</span>
     <svg class="odn-chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </summary>
-  <ul><li><a class="odn-item" href="../belly-demo/"><b>Belly</b><small>Character vape</small></a></li><li><span class="odn-item" aria-current="page"><b>Peel</b><small>Banana battery</small><i aria-hidden="true">✓</i></span></li><li><a class="odn-item" href="../hover-demo/"><b>Hover</b><small>Electric nectar collector</small></a></li><li><a class="odn-item" href="../hinge-demo/"><b>Hinge</b><small>Flip 510 battery</small></a></li></ul>
+  <ul><li><a class="odn-item" href="../belly-demo/"><b>Belly</b><small>Character vape</small></a></li><li><span class="odn-item" aria-current="page"><b>Peel</b><small>Banana battery</small><i aria-hidden="true">✓</i></span></li><li><a class="odn-item" href="../hover-demo/"><b>Hover</b><small>Electric nectar collector</small></a></li><li><a class="odn-item" href="../hinge-demo/"><b>Hinge</b><small>Flip 510 battery</small></a></li><li><a class="odn-item" href="../slim-twist-demo/"><b>Twist Slim Pen</b><small>510 battery</small></a></li><li><a class="odn-item" href="../quad-demo/"><b>Quad</b><small>Square 510 battery</small></a></li><li><a class="odn-item" href="../mojo-demo/"><b>Mojo</b><small>Silicone water pipe</small></a></li><li><a class="odn-item" href="../blaster-demo/"><b>Blaster</b><small>Silicone 4-in-1</small></a></li><li><a class="odn-item" href="../hyborg-demo/"><b>Hyborg</b><small>Silicone 4-in-1</small></a></li><li><a class="odn-item" href="../geode-demo/"><b>Geode</b><small>Silicone stash jar</small></a></li></ul>
 </details>
 <script>
   (() => { const d = document.getElementById('odn')
